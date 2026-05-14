@@ -1,30 +1,3 @@
-# =========================================================
-# reporting.py
-#
-# Chạy sau khi đã train xong:
-# python reporting.py
-#
-# Yêu cầu:
-# - best_attr_model.pt
-# - cropped/val.csv
-# - cropped/test.csv
-#
-# OUTPUT:
-# ├── report_output/
-# │   ├── val_summary.csv
-# │   ├── test_summary.csv
-# │   ├── val_per_attribute_metrics.csv
-# │   ├── test_per_attribute_metrics.csv
-# │   ├── val_classification_report.txt
-# │   ├── test_classification_report.txt
-# │   ├── loss_curve.png (nếu có metrics.csv)
-# │   ├── f1_curve.png (nếu có metrics.csv)
-# │   ├── confusion_matrix_*.png
-# │   └── roc_curve_*.png
-#
-# pip install torch torchvision pandas scikit-learn matplotlib pillow
-# =========================================================
-
 import os
 import torch
 import torch.nn as nn
